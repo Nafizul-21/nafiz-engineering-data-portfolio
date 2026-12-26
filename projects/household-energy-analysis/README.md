@@ -1,7 +1,7 @@
 # Household Energy Consumption Analysis
 
 **Author:** Nafizul Islam Khadem  
-**Status:** Phase 1 analysis prepared; rerun and personal review pending.  
+**Status:** Phase 1 exploratory analysis and Phase 2 model evaluation prepared; personal rerun and review pending.  
 **Tools:** Python, Pandas, Matplotlib, Seaborn
 
 ## Project question
@@ -26,11 +26,13 @@ The raw CSV is not included in this repository. The notebook loads it from `data
 4. Explore average appliance consumption by hour.
 5. Calculate Pearson correlations with numerical measurements.
 6. Explain what the results can and cannot tell us.
+7. Build a rolling one-step-ahead Ridge regression model and compare it with persistence and training-mean baselines.
 
 ## Files
 
 - [Notebook](notebooks/energy_analysis.ipynb) — reproducible, step-by-step analysis.
 - [Findings](reports/PHASE_1_FINDINGS.md) — summary of the verified source-data profile.
+- [Phase 2 model evaluation](reports/PHASE_2_MODEL_EVALUATION.md) — chronological Ridge model and baseline comparison.
 - [Data dictionary](docs/DATA_DICTIONARY.md) — descriptions of the dataset columns.
 - [Hourly chart](figures/average_energy_by_hour.svg) and [hourly summary CSV](data/processed/average_energy_by_hour.csv).
 - [Download script](scripts/download_data.py) — optional local copy of the raw CSV.
@@ -80,6 +82,10 @@ The hourly averages and correlation values are documented in the findings report
 - The data is time-series data; adjacent ten-minute measurements are not independent.
 - Phase 1 is exploratory analysis only. It does not contain a trained or validated prediction model.
 
-## Next phase
+## Phase 2 — model evaluation
 
-Phase 2 will develop time-aware features, use a chronological train/test split, establish a baseline and evaluate a regression model using MAE and RMSE. These steps will be added only after they have been run and checked.
+Phase 2 implements a rolling one-step-ahead Ridge regression model. The first 64% of usable rows are used for initial fitting, the next 16% for alpha selection, and the final 20% for an untouched chronological test. The model is compared with a previous-reading persistence baseline and a training-mean baseline using MAE, RMSE and R². See the [Phase 2 report](reports/PHASE_2_MODEL_EVALUATION.md).
+
+The report includes the measured trade-off: Ridge reduces RMSE versus persistence but has slightly higher MAE. This is reported honestly rather than presenting the model as better on every measure.
+
+**Before describing the project as personal experience, rerun the notebook yourself and make sure you can explain its assumptions and limitations.**
