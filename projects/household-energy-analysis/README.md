@@ -10,7 +10,7 @@ What patterns appear in household appliance electricity use, and how do indoor/o
 
 ## Dataset
 
-This project uses the **Appliances Energy Prediction** dataset by Luis Candanedo (2017), from the UCI Machine Learning Repository. The source CSV has 19,735 observations and 29 columns: a timestamp, 27 measured predictor variables, and the target `Appliances`. Records are at ten-minute intervals from 11 January to 27 May 2016. Appliance energy use is measured in watt-hours (Wh).
+This project uses the **Appliances Energy Prediction** dataset by Luis Candanedo (2017), from the UCI Machine Learning Repository. The source CSV has 19,735 observations and 29 columns: a timestamp, 27 measured predictor variables, and the target `Appliances`. Records are at ten-minute intervals from 11 January to 27 May 2016. Appliance energy use is measured in watt-hours (Wh) for each ten-minute observation.
 
 - [Official UCI dataset page](https://archive.ics.uci.edu/dataset/374/appliances-energy-prediction)
 - DOI: https://doi.org/10.24432/C5VC8G
@@ -31,7 +31,6 @@ The raw CSV is not included in this repository. The notebook loads it from `data
 
 - [Notebook](notebooks/energy_analysis.ipynb) — reproducible, step-by-step analysis.
 - [Findings](reports/PHASE_1_FINDINGS.md) — summary of the verified source-data profile.
-- [Phase 2 model evaluation](reports/PHASE_2_MODEL_EVALUATION.md) — chronological Ridge model and baseline comparison.
 - [Phase 2 model evaluation](reports/PHASE_2_MODEL_EVALUATION.md) — chronological Ridge model and baseline comparison.
 - [Data dictionary](docs/DATA_DICTIONARY.md) — descriptions of the dataset columns.
 - [Hourly chart](figures/average_energy_by_hour.svg) and [hourly summary CSV](data/processed/average_energy_by_hour.csv).
@@ -80,7 +79,7 @@ The hourly averages and correlation values are documented in the findings report
 - The dataset represents one low-energy house in Belgium over about 4.5 months, not all households or countries.
 - These are observational measurements. Correlation does not establish cause and effect.
 - The data is time-series data; adjacent ten-minute measurements are not independent.
-- Phase 1 is exploratory analysis only. It does not contain a trained or validated prediction model.
+- The Phase 1 report covers exploratory analysis only; model evaluation is documented separately in the Phase 2 report.
 
 ## Phase 2 — model evaluation
 
