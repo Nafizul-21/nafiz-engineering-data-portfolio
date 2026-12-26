@@ -1,0 +1,4 @@
+model,MAE_Wh,RMSE_Wh,R2
+Ridge regression,27.437,60.375,0.5561
+Persistence baseline (previous reading),26.591,66.353,0.4638
+Training-mean baseline,52.534,90.636,-0.0004
