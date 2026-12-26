@@ -20,12 +20,12 @@ The 29 columns comprise the timestamp, 27 measured explanatory variables and the
 
 | Statistic | Value |
 |---|---:|
-| Mean | 97.69 Wh |
-| Median | 60 Wh |
+| Mean | 97.69 Wh per ten-minute interval |
+| Median | 60 Wh per ten-minute interval |
 | Population standard deviation | 102.52 Wh |
 | Minimum | 10 Wh |
 | 95th percentile | 330 Wh |
-| Maximum | 1,080 Wh |
+| Maximum | 1,080 Wh per ten-minute interval |
 
 The mean is higher than the median, and the maximum is much higher than the median. This suggests a right-skewed distribution with some high-use intervals. The notebook includes a histogram so the distribution can be inspected visually.
 
