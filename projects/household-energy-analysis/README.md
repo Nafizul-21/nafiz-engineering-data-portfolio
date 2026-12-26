@@ -64,6 +64,8 @@ Open `notebooks/energy_analysis.ipynb` and run all cells. On Windows, activate t
 | Observations | 19,735 |
 | Total columns | 29 |
 | Missing cells in source CSV | 0 |
+| Duplicate rows in source CSV | 0 |
+| Source timestamps chronological | Yes |
 | Date range | 2016-01-11 17:00 to 2016-05-27 18:00 |
 | Mean appliance use | 97.69 Wh |
 | Median appliance use | 60 Wh |
