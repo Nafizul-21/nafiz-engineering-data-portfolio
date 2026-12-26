@@ -26,7 +26,6 @@ The raw CSV is not included in this repository. The notebook loads it from `data
 4. Explore average appliance consumption by hour.
 5. Calculate Pearson correlations with numerical measurements.
 6. Explain what the results can and cannot tell us.
-7. Build a rolling one-step-ahead Ridge regression model and compare it with persistence and training-mean baselines.
 
 ## Files
 
