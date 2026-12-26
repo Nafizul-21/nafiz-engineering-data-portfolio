@@ -1,6 +1,6 @@
 # Data dictionary
 
-The original source file has 29 columns: a timestamp, 27 measured explanatory variables and one target. Temperatures are in degrees Celsius (°C), relative humidity in percent (%), energy in watt-hours (Wh), wind speed in metres per second (m/s), visibility in kilometres (km), and atmospheric pressure in mm Hg.
+The original source file has 29 columns: a timestamp, 27 measured explanatory variables and one target. Temperatures are in degrees Celsius (°C), relative humidity in percent (%), energy per ten-minute observation in watt-hours (Wh), wind speed in metres per second (m/s), visibility in kilometres (km), and atmospheric pressure in mm Hg.
 
 | Column(s) | Meaning |
 |---|---|
