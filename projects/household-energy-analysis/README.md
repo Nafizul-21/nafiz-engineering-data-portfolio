@@ -39,7 +39,7 @@ The raw CSV is not included in this repository. The notebook downloads it from U
 ## Reproduce the analysis
 
 ### Option A — Google Colab
-1. Open the notebook above in GitHub.
+1. [Open this notebook directly in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
 2. Choose **Open in Colab** (or download the notebook and upload it to Colab).
 3. Run the cells from top to bottom. The notebook installs its dependencies and downloads the dataset from UCI.
 
