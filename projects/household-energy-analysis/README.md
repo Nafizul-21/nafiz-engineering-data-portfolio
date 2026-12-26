@@ -38,6 +38,8 @@ The raw CSV is not included in this repository. The notebook downloads it from U
 
 ## Reproduce the analysis
 
+New to Python or notebooks? Start with the [beginner guide](START_HERE.md).
+
 ### Option A — Google Colab
 1. [Open this notebook directly in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
 2. Choose **Open in Colab** (or download the notebook and upload it to Colab).
