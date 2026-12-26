@@ -1,3 +1,81 @@
 # Household Energy Consumption Analysis
 
-Project directory. See the notebook and report for the full Phase 1 work.
+**Author:** Nafizul Islam Khadem  
+**Status:** Phase 1 analysis prepared; rerun and personal review pending.  
+**Tools:** Python, Pandas, Matplotlib, Seaborn
+
+## Project question
+
+What patterns appear in household appliance electricity use, and how do indoor/outdoor environmental measurements relate to that use?
+
+## Dataset
+
+This project uses the **Appliances Energy Prediction** dataset by Luis Candanedo (2017), from the UCI Machine Learning Repository. The source CSV has 19,735 observations and 29 columns: a timestamp, 27 measured predictor variables, and the target `Appliances`. Records are at ten-minute intervals from 11 January to 27 May 2016. Appliance energy use is measured in watt-hours (Wh).
+
+- [Official UCI dataset page](https://archive.ics.uci.edu/dataset/374/appliances-energy-prediction)
+- DOI: https://doi.org/10.24432/C5VC8G
+- Licence: CC BY 4.0. Retain the creator and repository attribution when sharing or adapting the data.
+
+The raw CSV is not included in this repository. The notebook downloads it from UCI through the `ucimlrepo` package, so the first run requires an internet connection.
+
+## Phase 1 scope
+
+1. Download and inspect the public dataset.
+2. Check dimensions, data types, missing values and duplicate rows.
+3. Summarise appliance energy use.
+4. Explore average appliance consumption by hour.
+5. Calculate Pearson correlations with numerical measurements.
+6. Explain what the results can and cannot tell us.
+
+## Files
+
+- [Notebook](notebooks/energy_analysis.ipynb) — reproducible, step-by-step analysis.
+- [Findings](reports/PHASE_1_FINDINGS.md) — summary of the verified source-data profile.
+- [Data dictionary](docs/DATA_DICTIONARY.md) — descriptions of the dataset columns.
+- [Hourly chart](figures/average_energy_by_hour.svg) and [hourly summary CSV](data/processed/average_energy_by_hour.csv).
+- [Download script](scripts/download_data.py) — optional local copy of the raw CSV.
+- [Requirements](requirements.txt) — Python packages used.
+
+## Reproduce the analysis
+
+### Option A — Google Colab
+1. Open the notebook above in GitHub.
+2. Choose **Open in Colab** (or download the notebook and upload it to Colab).
+3. Run the cells from top to bottom. The notebook installs its dependencies and downloads the dataset from UCI.
+
+### Option B — run locally
+From this project folder:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+jupyter lab
+```
+
+Open `notebooks/energy_analysis.ipynb` and run all cells. On Windows, activate the environment with `.venv\\Scripts\\activate`.
+
+## Verified source-data profile
+
+| Check | Result |
+|---|---:|
+| Observations | 19,735 |
+| Total columns | 29 |
+| Missing cells in source CSV | 0 |
+| Date range | 2016-01-11 17:00 to 2016-05-27 18:00 |
+| Mean appliance use | 97.69 Wh |
+| Median appliance use | 60 Wh |
+| Minimum / maximum | 10 / 1,080 Wh |
+
+The hourly averages and correlation values are documented in the findings report. The notebook reproduces the calculations.
+
+## Limitations
+
+- The dataset represents one low-energy house in Belgium over about 4.5 months, not all households or countries.
+- These are observational measurements. Correlation does not establish cause and effect.
+- The data is time-series data; adjacent ten-minute measurements are not independent.
+- Phase 1 is exploratory analysis only. It does not contain a trained or validated prediction model.
+
+## Next phase
+
+Phase 2 will develop time-aware features, use a chronological train/test split, establish a baseline and evaluate a regression model using MAE and RMSE. These steps will be added only after they have been run and checked.
