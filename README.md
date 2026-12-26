@@ -10,6 +10,7 @@ Welcome to my learning portfolio. I am developing practical skills in Python, da
 This guided project uses an open household energy dataset to explore electricity-use patterns and environmental measurements.
 
 - [Project overview](projects/household-energy-analysis/README.md)
+- [Beginner setup guide](projects/household-energy-analysis/START_HERE.md)
 - [Jupyter notebook](projects/household-energy-analysis/notebooks/energy_analysis.ipynb)
 - [Phase 1 findings](projects/household-energy-analysis/reports/PHASE_1_FINDINGS.md)
 - [Dataset dictionary](projects/household-energy-analysis/docs/DATA_DICTIONARY.md)
