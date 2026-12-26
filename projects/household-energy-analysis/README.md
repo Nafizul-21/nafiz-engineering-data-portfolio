@@ -16,7 +16,7 @@ This project uses the **Appliances Energy Prediction** dataset by Luis Candanedo
 - DOI: https://doi.org/10.24432/C5VC8G
 - Licence: CC BY 4.0. Retain the creator and repository attribution when sharing or adapting the data.
 
-The raw CSV is not included in this repository. The notebook downloads it from UCI through the `ucimlrepo` package, so the first run requires an internet connection.
+The raw CSV is not included in this repository. The notebook loads it from `data/raw/` when you have used the download script; otherwise, it retrieves the dataset directly from UCI through `ucimlrepo`. The first online download requires an internet connection.
 
 ## Phase 1 scope
 
@@ -41,9 +41,9 @@ The raw CSV is not included in this repository. The notebook downloads it from U
 New to Python or notebooks? Start with the [beginner guide](START_HERE.md).
 
 ### Option A — Google Colab
-1. [Open this notebook directly in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
-2. Choose **Open in Colab** (or download the notebook and upload it to Colab).
-3. Run the cells from top to bottom. The notebook installs its dependencies and downloads the dataset from UCI.
+1. [Open the notebook directly in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
+2. Sign in if Colab asks you to, then choose **Runtime → Run all**.
+3. The first cell installs the required packages. The notebook then loads the local CSV if present or downloads it from UCI.
 
 ### Option B — run locally
 From this project folder:
@@ -67,8 +67,8 @@ Open `notebooks/energy_analysis.ipynb` and run all cells. On Windows, activate t
 | Duplicate rows in source CSV | 0 |
 | Source timestamps chronological | Yes |
 | Date range | 2016-01-11 17:00 to 2016-05-27 18:00 |
-| Mean appliance use | 97.69 Wh |
-| Median appliance use | 60 Wh |
+| Mean appliance use per ten-minute interval | 97.69 Wh |
+| Median appliance use per ten-minute interval | 60 Wh |
 | Minimum / maximum | 10 / 1,080 Wh |
 
 The hourly averages and correlation values are documented in the findings report. The notebook reproduces the calculations.
