@@ -1,0 +1,11 @@
+# Downloaded source data
+projects/household-energy-analysis/data/raw/
+# Generated local analysis outputs
+projects/household-energy-analysis/outputs/
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.DS_Store
