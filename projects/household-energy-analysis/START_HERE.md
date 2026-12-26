@@ -1,41 +1,56 @@
-# Start here — run your first data project
+# Start here — run your energy data project
 
-This is a guided beginner project. You do not need to install Python on your computer to complete the first run.
+This is a guided beginner project. You do not need to install Python on your computer to complete it.
 
-## Easiest route: Google Colab
+## Open the notebook in Google Colab
 
-1. Open the [Household Energy Analysis notebook in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
-2. Sign in to your Google account if asked.
-3. In Colab, choose **Runtime → Run all**.
-4. The first cell installs the required packages. Allow it to finish.
-5. The notebook then downloads the public UCI dataset, checks it, creates tables and displays charts.
-6. Read the Markdown explanation before each code cell. Do not just run the notebook without understanding the output.
+1. [Open the project notebook in Google Colab](https://colab.research.google.com/github/Nafizul-21/nafiz-engineering-data-portfolio/blob/main/projects/household-energy-analysis/notebooks/energy_analysis.ipynb).
+2. Sign in if Colab asks.
+3. Choose **Runtime → Run all**.
+4. The first cell installs the required packages.
+5. The notebook downloads the public UCI dataset, checks it, creates charts and runs the Phase 2 model evaluation.
 
-## What should you see?
+## What the notebook does
 
-The downloaded source snapshot used for this project contains:
-- 19,735 rows and 29 columns.
-- 0 missing cells.
-- Appliance energy use averaging about 97.69 Wh per ten-minute observation.
-- The highest average use by hour around 18:00, about 190.36 Wh.
+**Phase 1 — exploratory analysis**
+- Checks the dataset dimensions, missing values, duplicate rows and timestamps.
+- Summarises appliance energy use.
+- Explores usage by hour.
+- Examines correlations with sensor measurements.
 
-If your output differs, do not edit the data to force a match. Check that the notebook retrieved the correct dataset version and ask for help interpreting the difference.
+**Phase 2 — one-step-ahead prediction**
+- Uses only previous-interval sensor readings and previous appliance consumption to estimate the next ten-minute interval.
+- Splits observations chronologically into fitting, validation and final test periods.
+- Selects a Ridge regression regularisation value using validation data.
+- Compares Ridge with two simple baselines.
+- Reports MAE, RMSE and R².
 
-## What files does the notebook create?
+## How to interpret the model
 
-It creates an `outputs/` folder in the notebook's current working directory, containing:
-- `average_energy_by_hour.csv`
-- `average_energy_by_hour.png`
+The model's results are mixed, and that is okay:
+- Ridge has a lower RMSE than the previous-reading baseline.
+- Ridge has a slightly higher MAE than that baseline.
+- This means it reduces some large errors but is not best on every metric.
 
-In Colab, these files are in the Files panel on the left. To download one, right-click it and choose **Download**.
+Do not describe this as a production-ready energy forecasting system. It is a learning project using measurements from one home in Belgium.
+
+## Output files
+
+The notebook creates an `outputs/` folder containing:
+- Phase 1 hourly averages and chart.
+- Phase 2 validation results and model metrics.
+- A preview of test predictions.
+- A comparison plot and an actual-versus-predicted plot.
+
+In Colab, use the Files panel on the left to inspect or download them.
 
 ## Before adding this to your CV
 
 Please:
-- run the notebook yourself;
-- read the dataset description and data dictionary;
-- understand what a mean, median and correlation mean;
-- be able to explain why correlation does not prove causation;
-- be honest that machine-learning prediction is a future phase, not a completed result.
+- Run all notebook cells yourself.
+- Read the dataset description, data dictionary and both findings reports.
+- Understand a mean, median, correlation, train/validation/test split, MAE, RMSE and R².
+- Be able to explain why the model improves RMSE but not MAE versus persistence.
+- State clearly that the dataset covers one home and that generalisation has not been tested.
 
-The objective is to learn and produce work you can confidently explain in an interview.
+The goal is to build skills and produce work you can confidently explain in an interview.
