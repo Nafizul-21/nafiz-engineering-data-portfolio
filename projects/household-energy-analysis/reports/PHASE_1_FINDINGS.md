@@ -11,6 +11,8 @@ This report summarises the Appliances Energy Prediction source CSV by Luis Canda
 | Observations | 19,735 |
 | Columns | 29 |
 | Missing cells in source CSV | 0 |
+| Duplicate rows in source CSV | 0 |
+| Source timestamps chronological | Yes |
 | First timestamp | 2016-01-11 17:00 |
 | Last timestamp | 2016-05-27 18:00 |
 
