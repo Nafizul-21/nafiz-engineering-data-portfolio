@@ -24,7 +24,7 @@ The 29 columns comprise the timestamp, 27 measured explanatory variables and the
 |---|---:|
 | Mean | 97.69 Wh per ten-minute interval |
 | Median | 60 Wh per ten-minute interval |
-| Population standard deviation | 102.52 Wh |
+| Population standard deviation | 102.52 Wh per ten-minute interval |
 | Minimum | 10 Wh |
 | 95th percentile | 330 Wh |
 | Maximum | 1,080 Wh per ten-minute interval |
