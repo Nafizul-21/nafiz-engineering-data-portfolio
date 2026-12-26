@@ -1,7 +1,6 @@
-# Downloaded source data
+# Downloaded source data and generated analysis outputs
 projects/household-energy-analysis/data/raw/
-# Generated local analysis outputs
-projects/household-energy-analysis/outputs/
+**/outputs/
 # Python environments and cache
 .venv/
 venv/
