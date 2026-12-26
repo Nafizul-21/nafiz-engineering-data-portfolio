@@ -1,14 +1,14 @@
 # CV project entry — draft for use after your own review
 
-## Household Energy Consumption Analysis
-**Guided independent learning project | Python, Pandas, Matplotlib, Seaborn**
+## Household Energy Consumption Analysis and Short-Horizon Prediction
+**Guided independent learning project | Python, Pandas, scikit-learn, Matplotlib**
 
-*Phase 1: exploratory data analysis prepared; personal rerun and review pending.*
+*Phase 1 exploratory analysis and Phase 2 rolling one-step-ahead Ridge regression evaluation prepared. Personal rerun and review pending.*
 
 Suggested bullets to use only after you have rerun the notebook and can explain the work:
-- Retrieved and inspected a public household energy dataset containing 19,735 observations.
-- Checked dataset structure, missing values and descriptive statistics.
-- Analysed time-of-day appliance energy patterns and visualised hourly averages.
-- Explored Pearson correlations between appliance energy use and environmental measurements.
+- Analysed a public household energy dataset containing 19,735 observations.
+- Checked dataset structure, missing values, descriptive statistics and time-of-day consumption patterns.
+- Engineered lagged sensor, calendar and previous-consumption features for a ten-minute-ahead rolling prediction task.
+- Evaluated a Ridge regression model using a chronological train/validation/test split and compared MAE, RMSE and R² against persistence and training-mean baselines.
 
-Do not claim that you built a machine-learning prediction model. That is planned work for Phase 2, not completed work. Before adding this to a scholarship or job CV, run the notebook yourself and make sure you can explain the dataset, code, findings and limitations.
+Be prepared to explain why the model reduced RMSE but did not improve MAE versus the persistence baseline. Do not claim production deployment or generalisation to other homes.
