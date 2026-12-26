@@ -1,7 +1,7 @@
 # Household Energy Consumption Analysis
 
 **Author:** Nafizul Islam Khadem  
-**Status:** Phase 1 exploratory analysis and Phase 2 model evaluation prepared; personal rerun and review pending.  
+**Status:** Phase 1 exploratory analysis and Phase 2 rolling prediction model prepared; personal rerun and review pending.  
 **Tools:** Python, Pandas, Matplotlib, Seaborn
 
 ## Project question
@@ -32,6 +32,7 @@ The raw CSV is not included in this repository. The notebook loads it from `data
 
 - [Notebook](notebooks/energy_analysis.ipynb) — reproducible, step-by-step analysis.
 - [Findings](reports/PHASE_1_FINDINGS.md) — summary of the verified source-data profile.
+- [Phase 2 model evaluation](reports/PHASE_2_MODEL_EVALUATION.md) — chronological Ridge model and baseline comparison.
 - [Phase 2 model evaluation](reports/PHASE_2_MODEL_EVALUATION.md) — chronological Ridge model and baseline comparison.
 - [Data dictionary](docs/DATA_DICTIONARY.md) — descriptions of the dataset columns.
 - [Hourly chart](figures/average_energy_by_hour.svg) and [hourly summary CSV](data/processed/average_energy_by_hour.csv).
