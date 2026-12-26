@@ -5,8 +5,8 @@ The original source file has 29 columns: a timestamp, 27 measured explanatory va
 | Column(s) | Meaning |
 |---|---|
 | `date` | Date and time of the observation |
-| `Appliances` | Target: appliance energy use (Wh) |
-| `lights` | Energy use of light fixtures (Wh) |
+| `Appliances` | Target: appliance energy use (Wh per ten-minute interval) |
+| `lights` | Energy use of light fixtures (Wh per ten-minute interval) |
 | `T1`, `RH_1` | Kitchen temperature (°C) and humidity (%) |
 | `T2`, `RH_2` | Living-room temperature and humidity |
 | `T3`, `RH_3` | Laundry-room temperature and humidity |
