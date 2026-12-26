@@ -14,7 +14,6 @@ This guided project uses an open household energy dataset to explore electricity
 - [Jupyter notebook](projects/household-energy-analysis/notebooks/energy_analysis.ipynb)
 - [Phase 1 findings](projects/household-energy-analysis/reports/PHASE_1_FINDINGS.md)
 - [Phase 2 model evaluation](projects/household-energy-analysis/reports/PHASE_2_MODEL_EVALUATION.md)
-- [Phase 2 model evaluation](projects/household-energy-analysis/reports/PHASE_2_MODEL_EVALUATION.md)
 - [Dataset dictionary](projects/household-energy-analysis/docs/DATA_DICTIONARY.md)
 - [Hourly consumption chart](projects/household-energy-analysis/figures/average_energy_by_hour.svg)
 
