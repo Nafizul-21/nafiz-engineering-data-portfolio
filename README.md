@@ -5,7 +5,7 @@ Welcome to my learning portfolio. I am developing practical skills in Python, da
 ## Projects
 
 ### 1. Household Energy Consumption Analysis
-**Status: Phase 1 — exploratory analysis prepared; personal review and rerun pending.**
+**Status: Phase 1 exploratory analysis and Phase 2 model evaluation prepared; personal rerun and review pending.**
 
 This guided project uses an open household energy dataset to explore electricity-use patterns and environmental measurements.
 
@@ -13,6 +13,7 @@ This guided project uses an open household energy dataset to explore electricity
 - [Beginner setup guide](projects/household-energy-analysis/START_HERE.md)
 - [Jupyter notebook](projects/household-energy-analysis/notebooks/energy_analysis.ipynb)
 - [Phase 1 findings](projects/household-energy-analysis/reports/PHASE_1_FINDINGS.md)
+- [Phase 2 model evaluation](projects/household-energy-analysis/reports/PHASE_2_MODEL_EVALUATION.md)
 - [Dataset dictionary](projects/household-energy-analysis/docs/DATA_DICTIONARY.md)
 - [Hourly consumption chart](projects/household-energy-analysis/figures/average_energy_by_hour.svg)
 
